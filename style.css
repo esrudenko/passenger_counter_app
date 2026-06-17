@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url("./img/hero.jpg");
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    margin: 0 auto;
+}
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #10773b;
+    background-color: #eaf3e7;
+    text-shadow: 0px 2px 4px rgba(16, 119, 59, 0.15);
+    min-width: 460px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid #10773b;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+#counter {
+    font-family: "Roboto", sans-serif;
+    margin: 60px auto;
+    font-size: 8rem;
+    font-weight: 700;
+    text-align: center;
+    color: #ffa5a5;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+
+}
+.buttons_container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.btns {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    width: 240px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #10773b;
+    color: #eaf3e7;
+    border: 1px solid #10773b;
+    box-shadow: 0px 6px 16px rgba(16, 119, 59, 0.18);
+        transition: 0.3s ease;
+}
+
+.btns:hover {
+    background-color: #eaf3e7;
+        color: #10773b;
+    border: 1px solid rgba(16, 119, 59, 0.25);
+    box-shadow: 0px 4px 12px rgba(16, 119, 59, 0.1);
+}
+#saved_counter {
+    margin: 40px auto;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    color: #6d7c72;
+width: 460px;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    border: 1px solid rgba(16, 119, 59, 0.25);
+    box-shadow: 0px 4px 12px rgba(16, 119, 59, 0.1);
+}
